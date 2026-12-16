@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Capsule Wardrobe Math: 12 Pieces, 3 Months | Goods Journal</title>
+<meta name="description" content="A smaller wardrobe is only cheaper if the pieces survive a real week. We ran the cost-per-wear math on a 12-piece capsule.">
+<link rel="canonical" href="https://goodsjournal.pages.dev/articles/capsule-wardrobe-math.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Capsule Wardrobe Math: 12 Pieces, 3 Months | Goods Journal">
+<meta property="og:description" content="A smaller wardrobe is only cheaper if the pieces survive a real week. We ran the cost-per-wear math on a 12-piece capsule.">
+<meta property="og:url" content="https://goodsjournal.pages.dev/articles/capsule-wardrobe-math.html">
+<meta property="og:site_name" content="Goods Journal">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@300;400;500;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --paper:#F7F1E3;--paper-2:#EFE5D0;--ink:#1F1B16;--text:#3E362C;--muted:#74695B;
+ --teal:#0E5C58;--teal-deep:#0A3F3C;--coral:#E96B4C;--coral-deep:#C44A2E;--butter:#F2C85B;
+ --line:#CDBFAA;--max:1220px;
+}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{font-family:'Work Sans',Arial,sans-serif;background:var(--paper);color:var(--text);line-height:1.75;font-size:16px}
+h1,h2,h3,.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.015em;color:var(--ink)}
+em{font-style:italic}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.mono{font-family:'Courier Prime',monospace;text-transform:uppercase;letter-spacing:.12em}
+.container{max-width:var(--max);margin:0 auto;padding:0 28px}
+.topbar{background:var(--teal-deep);color:var(--paper);font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:9px 16px}
+.topbar b{color:var(--butter);font-weight:400}
+header{background:var(--paper);border-bottom:1px solid var(--ink)}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0 16px}
+.brand{font-family:'DM Serif Display',serif;font-size:46px;line-height:1;letter-spacing:-.025em;color:var(--ink);white-space:nowrap}
+.brand em{color:var(--coral)}
+.issue{text-align:right;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+.navrow{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 0}
+.navlinks{display:flex;gap:26px;flex-wrap:wrap}
+.navlinks a{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:var(--text)}
+.navlinks a:hover{color:var(--coral)}
+.navcta{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.11em;text-transform:uppercase;border-bottom:1px solid var(--coral);padding-bottom:3px;color:var(--ink);white-space:nowrap}
+.hero{background:radial-gradient(circle at 90% 8%, rgba(242,200,91,.55) 0, transparent 32%),linear-gradient(180deg,var(--paper) 0%,#F2E9D8 100%);border-bottom:1px solid var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:58px;align-items:start;padding:64px 0 68px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-bottom:24px}
+.eyebrow:before{content:"";width:11px;height:11px;background:var(--coral);display:block}
+.hero h1{font-size:clamp(58px,7vw,108px);line-height:.88;letter-spacing:-.035em}
+.hero h1 em{color:var(--coral)}
+.hero .intro{max-width:520px;margin-top:28px;font-size:18px;color:#574D40;line-height:1.72}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}
+.btn.solid{background:var(--teal);border-color:var(--teal);color:var(--paper)}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--paper-2)}
+.hero-note{margin-top:26px;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.issue-box{background:var(--teal);color:var(--paper);padding:30px;border-top:6px solid var(--coral)}
+.box-head{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--butter);padding-bottom:18px;border-bottom:1px solid rgba(247,241,227,.22)}
+.box-num{font-family:'DM Serif Display',serif;font-size:82px;line-height:.8;color:var(--butter);margin:22px 0 14px}
+.issue-box .cat{font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--butter);margin-bottom:10px}
+.issue-box h2{color:var(--paper);font-size:34px;line-height:1.04;margin-bottom:12px}
+.issue-box p{font-size:14px;line-height:1.7;color:rgba(247,241,227,.8);margin-bottom:18px}
+.issue-box .read{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--butter);border-bottom:1px solid var(--butter);padding-bottom:3px}
+.issue-list{margin-top:24px;border-top:1px solid rgba(247,241,227,.22)}
+.issue-list a{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid rgba(247,241,227,.16)}
+.issue-list .n{font-family:'Courier Prime',monospace;font-size:10px;color:var(--butter);padding-top:3px}
+.issue-list .t{font-family:'DM Serif Display',serif;font-size:20px;line-height:1.1;color:var(--paper)}
+.issue-list a:hover .t{color:var(--butter)}
+.section{padding:80px 0}
+.section.alt{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head .kicker{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-bottom:12px}
+.sec-head h2{font-size:clamp(40px,4.8vw,62px);line-height:.98}
+.sec-head p{max-width:420px;color:var(--muted);font-size:15px;margin-top:10px}
+.sec-link{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--coral);padding-bottom:4px;white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filter-btn{font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;padding:9px 13px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.filter-btn:hover{background:var(--butter)}
+.filter-btn.on{background:var(--ink);color:var(--paper)}
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.story{background:var(--paper);padding:32px 30px;display:flex;flex-direction:column;min-height:270px}
+.story-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin-bottom:24px}
+.story-cat{color:var(--coral)}
+.story h3{font-size:33px;line-height:1.06;margin-bottom:13px}
+.story h3 a:hover{color:var(--coral)}
+.story p{font-size:14.5px;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.story-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:15px;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.story .read{color:var(--teal);font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase}
+.story .read:hover{color:var(--coral)}
+.shelves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.shelf{border-top:4px solid var(--c);padding:20px 0 6px}
+.shelf .n{font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+.shelf h3{font-size:29px;line-height:1.07;margin-bottom:8px;color:var(--ink)}
+.shelf p{font-size:13.5px;line-height:1.7;color:var(--muted)}
+.method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.step{padding-top:22px;border-top:1px solid var(--ink)}
+.step .n{font-family:'DM Serif Display',serif;font-size:54px;line-height:1;color:var(--coral);margin-bottom:14px}
+.step h3{font-size:29px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--muted);line-height:1.75}
+.band{background:var(--coral);color:var(--ink);padding:56px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.band-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.band .kicker{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:12px}
+.band h2{font-size:clamp(38px,4.6vw,58px);line-height:.98}
+.band p{font-size:15px;line-height:1.7;color:#3B2B20;margin-top:14px;max-width:560px}
+.band a.btn{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.band a.btn:hover{background:var(--teal-deep);border-color:var(--teal-deep)}
+footer{padding:56px 0 26px;background:var(--teal-deep);color:rgba(247,241,227,.78)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:38px;padding-bottom:36px;border-bottom:1px solid rgba(247,241,227,.22)}
+.foot .brand{color:var(--paper);font-size:34px}
+.foot .brand em{color:var(--butter)}
+.foot-brand p{margin-top:16px;max-width:300px;font-size:14px;line-height:1.75}
+.foot h4{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--butter);margin-bottom:15px;font-weight:400}
+.foot a{display:block;font-size:14px;color:rgba(247,241,227,.78);margin-bottom:10px}
+.foot a:hover{color:var(--butter)}
+.copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:rgba(247,241,227,.55)}
+.page-head{padding:34px 0 0}
+.breadcrumb{font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a:hover{color:var(--coral)}
+.breadcrumb span{margin:0 8px;color:#A99C88}
+.article-head{padding:10px 0 30px;border-bottom:1px solid var(--ink)}
+.article-head .kicker{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);margin-bottom:18px}
+.article-head h1{font-size:clamp(44px,6vw,84px);line-height:.94;max-width:980px;margin-bottom:20px}
+.article-head .lede{font-size:20px;line-height:1.65;color:#574D40;max-width:760px;margin-bottom:20px}
+.article-head .byline{display:flex;gap:18px;flex-wrap:wrap;font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.article-shell{display:grid;grid-template-columns:150px minmax(0,720px);gap:56px;justify-content:center;padding-top:42px;padding-bottom:70px}
+.article-rail{position:sticky;top:26px;align-self:start;border-top:2px solid var(--ink);padding-top:14px}
+.article-rail .rail-brand{font-family:'DM Serif Display',serif;font-size:24px;line-height:1;color:var(--ink);margin-bottom:20px}
+.rail-label{font-family:'Courier Prime',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:5px}
+.rail-value{font-size:13px;line-height:1.5;color:var(--text);margin-bottom:18px}
+.prose{min-width:0}
+.prose > p:first-of-type::first-letter{font-family:'DM Serif Display',serif;font-size:76px;float:left;line-height:.72;padding:10px 12px 0 0;color:var(--teal)}
+.prose p{margin-bottom:22px;color:#40382E;font-size:17px;line-height:1.85}
+.prose h2{font-size:36px;line-height:1.08;margin:42px 0 15px}
+.prose ul{margin:0 0 23px 20px}
+.prose li{margin-bottom:9px;font-size:16px;line-height:1.75;color:#40382E}
+.prose li strong{color:var(--ink)}
+.prose .pull{margin:34px 0;padding:18px 0 18px 22px;border-left:4px solid var(--coral);font-family:'DM Serif Display',serif;font-size:30px;line-height:1.22;color:var(--teal-deep)}
+.prose .verdict{background:var(--paper-2);border:1px solid var(--ink);padding:28px 30px;margin:38px 0}
+.verdict .label{font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:9px}
+.verdict h3{font-size:30px;line-height:1.08;margin-bottom:9px}
+.verdict p{margin:0;font-size:16px;color:var(--text);line-height:1.72}
+.prose .note{font-family:'Courier Prime',monospace;font-size:10.5px;letter-spacing:.02em;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin:28px 0;line-height:1.7}
+.related{padding:20px 0 72px;border-top:1px solid var(--ink);margin-top:8px}
+.related h2{font-size:42px;margin-bottom:22px}
+.related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.related-card{border:1px solid var(--line);background:var(--paper);padding:26px}
+.related-card .cat{font-family:'Courier Prime',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:13px}
+.related-card h3{font-size:28px;line-height:1.08;margin-bottom:10px}
+.related-card h3 a:hover{color:var(--coral)}
+.related-card p{font-size:14px;color:var(--muted);line-height:1.7}
+.about-hero{background:var(--teal);color:var(--paper);padding:70px 0}
+.about-hero .kicker{font-family:'Courier Prime',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--butter);margin-bottom:16px}
+.about-hero h1{color:var(--paper);font-size:clamp(44px,6vw,86px);line-height:.95;max-width:920px}
+.about-hero p{font-size:19px;line-height:1.7;color:rgba(247,241,227,.82);max-width:740px;margin-top:22px}
+.about-shell{display:grid;grid-template-columns:150px minmax(0,720px);gap:56px;justify-content:center;padding-top:48px;padding-bottom:76px}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:200;background:transparent}
+.progress i{display:block;height:100%;width:100%;background:var(--coral);transform-origin:0 50%;transform:scaleX(0)}
+@media(max-width:1020px){
+ .hero-grid{grid-template-columns:1fr;gap:40px;padding:50px 0 54px}
+ .band-grid{grid-template-columns:1fr;gap:26px}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ .shelves{grid-template-columns:1fr 1fr}
+ .article-shell,.about-shell{grid-template-columns:1fr;gap:26px}
+ .article-rail{position:static;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;gap:18px;align-items:baseline}
+ .article-rail .rail-brand{display:none}
+}
+@media(max-width:680px){
+ .masthead{padding:16px 0 12px}
+ .brand{font-size:36px}
+ .issue{font-size:8.5px}
+ .navrow{gap:12px}
+ .navlinks{gap:16px}
+ .navlinks a{font-size:9px}
+ .navcta{display:none}
+ .hero h1{font-size:64px}
+ .stories,.related-grid{grid-template-columns:1fr}
+ .shelves,.method{grid-template-columns:1fr}
+ .section{padding:58px 0}
+ .article-head h1{font-size:44px}
+ .prose h2{font-size:30px}
+ .prose .pull{font-size:26px}
+ .foot-grid{grid-template-columns:1fr}
+}</style>
+</head>
+<body>
+<div class="topbar">Vol. 01 &nbsp;&middot;&nbsp; Independent reviews for daily life &nbsp;&middot;&nbsp; No paid placements</div>
+<header><div class="container">
+  <div class="masthead">
+    <a class="brand" href="/index.html">Goods <em>Journal</em></a>
+    <div class="issue">Issue No. 01<br>December 2026</div>
+  </div>
+  <div class="navrow">
+    <nav class="navlinks"><a href="/index.html#journal">The Journal</a><a href="/index.html#shelves">Shelves</a><a href="/index.html#method">Method</a><a href="/about.html">About</a></nav>
+    <a class="navcta" href="/index.html#journal">Latest stories</a>
+  </div>
+</div></header>
+<div class="progress"><i id="bar"></i></div>
+<div class="container page-head"><div class="breadcrumb"><a href="/index.html">Home</a><span>/</span><a href="/index.html#journal">The Journal</a><span>/</span>Style</div></div>
+<header class="article-head"><div class="container">
+  <div class="kicker">Style</div>
+  <h1>The Capsule Wardrobe Math: 12 Pieces, 3 Months</h1>
+  <p class="lede">A smaller wardrobe is only cheaper if the pieces survive a real week. We ran the cost-per-wear math on a 12-piece capsule.</p>
+  <div class="byline"><span>December 15, 2026</span><span>7 min read</span><span>By Goods Journal</span></div>
+</div></header>
+<div class="container article-shell">
+  <aside class="article-rail">
+    <div class="rail-brand">Goods Journal</div>
+    <div class="rail-label">Issue</div><div class="rail-value">No. 01</div>
+    <div class="rail-label">Filed under</div><div class="rail-value">Style</div>
+    <div class="rail-label">Published</div><div class="rail-value">December 15, 2026</div>
+  </aside>
+  <div class="prose">
+<p>A capsule wardrobe is usually sold as a minimalist fantasy: a rail of neutral clothes, one perfect white shirt and the promise that you will never think about what to wear again. The useful version is less romantic. It is a small set of clothes that fits your actual week, survives the laundry and gets worn often enough to justify its price.</p>
+<h2>Start with the week, not the rack</h2>
+<p>Before buying anything, write down what you wore for seven days. Note the conditions as well as the clothes: office, commute, school run, dinner, gym, wet weather. The list is usually smaller and more repetitive than expected. That repetition is the foundation of a capsule.</p>
+<ul>
+<li><strong>The conditions:</strong> how many days are smart, how many are casual, and how often do you walk in the rain?</li>
+<li><strong>The laundry rhythm:</strong> a piece you wear twice before washing is worth more than three pieces that need dry cleaning.</li>
+<li><strong>The shoes:</strong> most failed capsules ignore footwear and then stop working at the front door.</li>
+</ul>
+<h2>Cost per wear is the only useful number</h2>
+<p>A jacket at $120 worn 80 times over two winters costs $1.50 a wear. A $35 jacket worn six times and replaced twice costs more. The arithmetic is not an argument for buying the most expensive thing; it is an argument for counting the times a piece actually gets used.</p>
+<p>This is where the capsule idea becomes practical. Instead of asking whether a shirt is cheap enough, ask how many of your week’s conditions it covers. A plain, mid-weight shirt that works for the office and the weekend earns its place faster than a statement piece that is right for one dinner a season.</p>
+<h2>The 12-piece test</h2>
+<p>The exact number matters less than the roles. A workable twelve-piece core usually has three tops, two bottoms, one overshirt or dress, two pairs of shoes, one outer layer, a bag and whatever layer makes the weather bearable.</p>
+<div class="pull">A capsule wardrobe is not the smallest wardrobe. It is the one you can stop negotiating with.</div>
+<p>That is a list of jobs, not a shopping list. If your week has four office days, the tops and shoes should reflect that. If you work from home, the outer layer may matter less than a comfortable chair and a good pair of trousers.</p>
+<h2>Where the idea fails</h2>
+<p>Capsules fail when they are built for a climate you do not live in, a laundry schedule you do not have, or a version of your life that is more formal than the one you actually live. They also fail if they leave you afraid to wear the good things. A capsule that only works when the weather is mild is a mood board, not a wardrobe.</p>
+<p>The honest test is tedious: wash the twelve pieces, wear them for three months, and note what needed ironing, mending or replacing. If two pieces account for most of the wear, that is not failure; it is useful evidence for the next season.</p>
+<h2>The call</h2>
+<p>Start with a week of records, not a shopping spree. A capsule wardrobe earns its keep when it removes friction from a real morning, and the only number that matters is how often each piece gets worn.</p>
+<div class="verdict"><div class="label">The call</div><h3>Build the week, then buy the gaps</h3><p>A capsule only works if it covers the conditions you actually meet. Start with seven days of evidence, fill the real gaps, and judge every purchase by cost per wear rather than the smallest possible rail.</p></div>
+</div>
+</div>
+<div class="container related"><h2>More from the journal</h2><div class="related-grid"><article class="related-card"><div class="cat">Home</div><h3><a href="/articles/cast-iron-skillet-value.html">A Cast-Iron Skillet Is Still the Cheapest Pan You Can Buy</a></h3><p>The pan costs more upfront. The next twenty years are where it wins. The case for cast iron, including when it is the wrong choice.</p></article><article class="related-card"><div class="cat">Software</div><h3><a href="/articles/cloud-storage-family-plan.html">Cloud Storage for a Family: The 200GB Question</a></h3><p>The plan is not the problem; the family’s photo habits are. How to count devices, separate sync from backup and choose the smallest plan that works.</p></article></div></div>
+<footer class="foot"><div class="container">
+  <div class="foot-grid">
+    <div class="foot-brand"><a class="brand" href="/index.html">Goods <em>Journal</em></a><p>Independent reviews for the things you live with — style, home, software and travel. Clear reasoning, no paid placements.</p></div>
+    <div class="foot"><h4>Read</h4><a href="/index.html#journal">The Journal</a><a href="/index.html#shelves">Shelves</a><a href="/index.html#method">How we choose</a></div>
+    <div class="foot"><h4>Company</h4><a href="/about.html">About</a><a href="mailto:hello@goodsjournal.com">Contact</a></div>
+    <div class="foot"><h4>Details</h4><a href="/sitemap.xml">Sitemap</a><a href="/robots.txt">Robots</a></div>
+  </div>
+  <div class="copy"><span>&copy; 2026 Goods Journal. All rights reserved.</span><span>Goods worth the shelf space.</span></div>
+</div></footer>
+<script>(function(){var b=document.getElementById('bar');if(!b)return;var d=document.documentElement;function u(){var h=d.scrollHeight-d.clientHeight;b.style.transform='scaleX('+(h?Math.min(1,Math.max(0,d.scrollTop/h)):0)+')';}window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();</script>
+</body></html>
